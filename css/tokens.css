@@ -1,0 +1,62 @@
+/* Tokens de design do Somar.
+   Tema escuro (perfil Kaique): preto e roxo.
+   Tema claro (perfil Débora): branco e roxo. */
+
+:root {
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --tabbar-h: 68px;
+  --topbar-h: 56px;
+  --max-w: 640px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0a0f;
+  --surface: #15131c;
+  --surface-2: #1e1b28;
+  --surface-3: #2a2637;
+  --border: #2b2738;
+  --text: #f6f4fb;
+  --text-2: #b8b2c7;
+  --muted: #7f7891;
+  --primary: #8b5cf6;
+  --primary-strong: #a78bfa;
+  --primary-soft: rgba(139, 92, 246, .16);
+  --on-primary: #ffffff;
+  --income: #4ade80;
+  --expense: #f87171;
+  --hero-bg: linear-gradient(140deg, #2e1065 0%, #4c1d95 55%, #6d28d9 100%);
+  --hero-text: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .45);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #f7f4fd;
+  --surface-2: #efe9fa;
+  --surface-3: #e2d8f5;
+  --border: #e6dff3;
+  --text: #19141f;
+  --text-2: #4a4357;
+  --muted: #847d93;
+  --primary: #7c3aed;
+  --primary-strong: #6d28d9;
+  --primary-soft: rgba(124, 58, 237, .10);
+  --on-primary: #ffffff;
+  --income: #15803d;
+  --expense: #dc2626;
+  --hero-bg: linear-gradient(140deg, #7c3aed 0%, #9f67fa 60%, #c4a6ff 100%);
+  --hero-text: #ffffff;
+  --shadow: 0 10px 30px rgba(76, 29, 149, .14);
+}
