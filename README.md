@@ -15,12 +15,16 @@ Com `localStorage`, cada aparelho só vê os dados lançados nele. A sincroniza�
 
 ## Rodar localmente
 
-Não há etapa de build. Sirva a pasta com qualquer servidor estático:
+Não há etapa de build. Basta abrir o `index.html` com dois cliques: o app roda direto do arquivo (`file://`), com os dados no `localStorage` do navegador.
+
+Abrindo pelo arquivo, o app não instala nem usa o service worker. Para testar a instalação e o modo offline, sirva a pasta por HTTPS (ou por `http://localhost`):
 
 ```bash
 python3 -m http.server 8000
 # abra http://localhost:8000
 ```
+
+Os dados de `file://` e de `http://localhost` ficam separados, porque o navegador os trata como sites diferentes.
 
 ## Publicar no Cloudflare Pages
 
@@ -38,6 +42,7 @@ O arquivo `_headers` evita que o navegador guarde em cache o `sw.js`, o `index.h
 index.html, manifest.webmanifest, sw.js, _headers
 assets/icons/     ícones do app
 css/              tokens (temas), base e componentes
+js/loader.js      carregador de módulos (Somar.define / require)
 js/app.js         inicialização, rotas e service worker
 js/router.js      navegação por hash (#/dashboard)
 js/store/         db.js (localStorage), migrations.js, seed.js
@@ -46,6 +51,8 @@ js/views/         uma tela por arquivo
 js/components/    folha inferior, avisos, seletores
 js/utils/         moeda, datas, ids, DOM
 ```
+
+Cada arquivo em `js/` chama `Somar.define('pasta/nome', function (require) { ... })` e pega o que precisa com `require('pasta/nome')`. Ao criar um arquivo novo, adicione um `<script>` para ele no `index.html` e inclua-o na lista `ASSETS` do `sw.js`.
 
 ## Modelo de dados
 

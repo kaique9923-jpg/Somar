@@ -6,7 +6,6 @@
   <title>Somar</title>
   <meta name="description" content="Finanças pessoais para dois perfis, offline.">
   <meta name="theme-color" content="#0b0a0f">
-  <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -44,6 +43,33 @@
     </nav>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-  <script type="module" src="js/app.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/components/pickers.js"></script>
+  <script src="js/components/sheet.js"></script>
+  <script src="js/components/toast.js"></script>
+  <script src="js/models/accounts.js"></script>
+  <script src="js/models/categories.js"></script>
+  <script src="js/models/profiles.js"></script>
+  <script src="js/models/tags.js"></script>
+  <script src="js/models/transactions.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/store/db.js"></script>
+  <script src="js/store/migrations.js"></script>
+  <script src="js/store/seed.js"></script>
+  <script src="js/utils/dates.js"></script>
+  <script src="js/utils/dom.js"></script>
+  <script src="js/utils/ids.js"></script>
+  <script src="js/utils/money.js"></script>
+  <script src="js/views/accounts.js"></script>
+  <script src="js/views/categories.js"></script>
+  <script src="js/views/dashboard.js"></script>
+  <script src="js/views/profile.js"></script>
+  <script src="js/views/settings.js"></script>
+  <script src="js/views/transaction-form.js"></script>
+  <script src="js/views/transactions.js"></script>
+  <script src="js/app.js"></script>
+  <script>Somar.require('app');</script>
 </body>
 </html>
