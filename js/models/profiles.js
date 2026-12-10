@@ -1,5 +1,9 @@
-import * as db from '../store/db.js';
+Somar.define('models/profiles', function (require) {
+  const db = require('store/db');
 
-export const listProfiles = () => db.all('profiles');
-export const getProfile = (id) => db.get('profiles', id);
-export const updateProfile = (id, patch) => db.update('profiles', id, patch);
+  const listProfiles = () => db.all('profiles');
+  const getProfile = (id) => db.get('profiles', id);
+  const updateProfile = (id, patch) => db.update('profiles', id, patch);
+
+  return { listProfiles, getProfile, updateProfile };
+});

@@ -1,6 +1,6 @@
 // Service worker do Somar: guarda o app inteiro no cache para funcionar offline.
 // Ao mudar qualquer arquivo do app, aumente VERSION para os aparelhos baixarem a nova versão.
-const VERSION = 'somar-v1';
+const VERSION = 'somar-v2';
 const ASSETS = [
   './',
   './assets/icons/apple-touch-icon.png',
@@ -13,6 +13,7 @@ const ASSETS = [
   './css/components.css',
   './css/tokens.css',
   './js/app.js',
+  './js/loader.js',
   './js/components/pickers.js',
   './js/components/sheet.js',
   './js/components/toast.js',
